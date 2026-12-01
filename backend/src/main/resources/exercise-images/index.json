@@ -1,0 +1,267 @@
+[
+ {
+  "name": "Leg Press Machine",
+  "group": "Leg Day",
+  "file": "leg-press-machine.jpg"
+ },
+ {
+  "name": "Romanian Deadlift",
+  "group": "Leg Day",
+  "file": "romanian-deadlift.jpg"
+ },
+ {
+  "name": "Smith Machine Squat",
+  "group": "Leg Day",
+  "file": "smith-machine-squat.jpg"
+ },
+ {
+  "name": "Cable Pull-Through",
+  "group": "Leg Day",
+  "file": "cable-pull-through.jpg"
+ },
+ {
+  "name": "Barbell Back Squat",
+  "group": "Leg Day",
+  "file": "barbell-back-squat.jpg"
+ },
+ {
+  "name": "Lying Leg Curl Machine",
+  "group": "Leg Day",
+  "file": "lying-leg-curl-machine.jpg"
+ },
+ {
+  "name": "Dumbbell Step-Ups",
+  "group": "Leg Day",
+  "file": "dumbbell-step-ups.jpg"
+ },
+ {
+  "name": "Hack Squat Machine",
+  "group": "Leg Day",
+  "file": "hack-squat-machine.jpg"
+ },
+ {
+  "name": "Smith Split Squat",
+  "group": "Leg Day",
+  "file": "smith-split-squat.jpg"
+ },
+ {
+  "name": "Cable Kickbacks",
+  "group": "Leg Day",
+  "file": "cable-kickbacks.jpg"
+ },
+ {
+  "name": "Leg Extension Machine",
+  "group": "Leg Day",
+  "file": "leg-extension-machine.jpg"
+ },
+ {
+  "name": "Reverse Lunges",
+  "group": "Leg Day",
+  "file": "reverse-lunges.jpg"
+ },
+ {
+  "name": "Step-Ups",
+  "group": "Leg Day",
+  "file": "step-ups.jpg"
+ },
+ {
+  "name": "Barbell Hip Thrust",
+  "group": "Leg Day",
+  "file": "barbell-hip-thrust.jpg"
+ },
+ {
+  "name": "Sled Push",
+  "group": "Leg Day",
+  "file": "sled-push.jpg"
+ },
+ {
+  "name": "Glute Bridge Machine",
+  "group": "Leg Day",
+  "file": "glute-bridge-machine.jpg"
+ },
+ {
+  "name": "Bicep Curls",
+  "group": "Arm Day",
+  "file": "bicep-curls.jpg"
+ },
+ {
+  "name": "Tricep Kickbacks",
+  "group": "Arm Day",
+  "file": "tricep-kickbacks.jpg"
+ },
+ {
+  "name": "Cable Bicep Curl",
+  "group": "Arm Day",
+  "file": "cable-bicep-curl.jpg"
+ },
+ {
+  "name": "Front Raises",
+  "group": "Arm Day",
+  "file": "front-raises.jpg"
+ },
+ {
+  "name": "Overhead Extension",
+  "group": "Arm Day",
+  "file": "overhead-extension.jpg"
+ },
+ {
+  "name": "Concentration Curls",
+  "group": "Arm Day",
+  "file": "concentration-curls.jpg"
+ },
+ {
+  "name": "Cable Overhead",
+  "group": "Arm Day",
+  "file": "cable-overhead.jpg"
+ },
+ {
+  "name": "Close-Grip Bench Press",
+  "group": "Arm Day",
+  "file": "close-grip-bench-press.jpg"
+ },
+ {
+  "name": "Tricep Pushdowns",
+  "group": "Arm Day",
+  "file": "tricep-pushdowns.jpg"
+ },
+ {
+  "name": "Front Plate Raise",
+  "group": "Arm Day",
+  "file": "front-plate-raise.jpg"
+ },
+ {
+  "name": "Single-Arm Cable Raise",
+  "group": "Arm Day",
+  "file": "single-arm-cable-raise.jpg"
+ },
+ {
+  "name": "Upright Rows",
+  "group": "Arm Day",
+  "file": "upright-rows.jpg"
+ },
+ {
+  "name": "Medicine Ball Push Press",
+  "group": "Arm Day",
+  "file": "medicine-ball-push-press.jpg"
+ },
+ {
+  "name": "Skull Crushers",
+  "group": "Arm Day",
+  "file": "skull-crushers.jpg"
+ },
+ {
+  "name": "Lateral Raises",
+  "group": "Arm Day",
+  "file": "lateral-raises.jpg"
+ },
+ {
+  "name": "Dumbbell Wrist Curl",
+  "group": "Arm Day",
+  "file": "dumbbell-wrist-curl.jpg"
+ },
+ {
+  "name": "Lat Pulldown",
+  "group": "Back & Posture",
+  "file": "lat-pulldown.jpg"
+ },
+ {
+  "name": "Back Extension Hold",
+  "group": "Back & Posture",
+  "file": "back-extension-hold.jpg"
+ },
+ {
+  "name": "Wide-Grip Cable Row",
+  "group": "Back & Posture",
+  "file": "wide-grip-cable-row.jpg"
+ },
+ {
+  "name": "Single-Arm Cable Row",
+  "group": "Back & Posture",
+  "file": "single-arm-cable-row.jpg"
+ },
+ {
+  "name": "Face Pulls",
+  "group": "Back & Posture",
+  "file": "face-pulls.jpg"
+ },
+ {
+  "name": "Chest-Supported Row",
+  "group": "Back & Posture",
+  "file": "chest-supported-row.jpg"
+ },
+ {
+  "name": "Single-Arm Row",
+  "group": "Back & Posture",
+  "file": "single-arm-row.jpg"
+ },
+ {
+  "name": "Bent-Over Row",
+  "group": "Back & Posture",
+  "file": "bent-over-row.jpg"
+ },
+ {
+  "name": "Superman Hold",
+  "group": "Back & Posture",
+  "file": "superman-hold.jpg"
+ },
+ {
+  "name": "Rear Delt Fly",
+  "group": "Back & Posture",
+  "file": "rear-delt-fly.jpg"
+ },
+ {
+  "name": "Cable Rear Delt Fly",
+  "group": "Back & Posture",
+  "file": "cable-rear-delt-fly.jpg"
+ },
+ {
+  "name": "Front Raise",
+  "group": "Dumbbell Bench",
+  "file": "front-raise.jpg"
+ },
+ {
+  "name": "Chest Press",
+  "group": "Dumbbell Bench",
+  "file": "chest-press.jpg"
+ },
+ {
+  "name": "Reverse Fly",
+  "group": "Dumbbell Bench",
+  "file": "reverse-fly.jpg"
+ },
+ {
+  "name": "Incline Chest Press",
+  "group": "Dumbbell Bench",
+  "file": "incline-chest-press.jpg"
+ },
+ {
+  "name": "Incline Chest Fly",
+  "group": "Dumbbell Bench",
+  "file": "incline-chest-fly.jpg"
+ },
+ {
+  "name": "Shoulder Press",
+  "group": "Dumbbell Bench",
+  "file": "shoulder-press.jpg"
+ },
+ {
+  "name": "Bench Step-Up",
+  "group": "Dumbbell Bench",
+  "file": "bench-step-up.jpg"
+ },
+ {
+  "name": "Chest Fly",
+  "group": "Dumbbell Bench",
+  "file": "chest-fly.jpg"
+ },
+ {
+  "name": "Bench Pullover",
+  "group": "Dumbbell Bench",
+  "file": "bench-pullover.jpg"
+ },
+ {
+  "name": "Bench Row",
+  "group": "Dumbbell Bench",
+  "file": "bench-row.jpg"
+ }
+]

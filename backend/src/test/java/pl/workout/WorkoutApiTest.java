@@ -128,7 +128,11 @@ class WorkoutApiTest {
         mvc.perform(get("/api/exercises"))
            .andExpect(jsonPath("$[?(@.name=='Leg Press Machine')].imageUrl").value("/api/images/leg-press-machine.jpg"))
            .andExpect(jsonPath("$[?(@.name=='Bench Row')].muscleGroup").value("Dumbbell Bench"));
-        mvc.perform(get("/api/exercises")).andExpect(jsonPath("$.length()").value(53))
+        mvc.perform(get("/api/exercises")).andExpect(jsonPath("$.length()").value(65))
+           .andExpect(jsonPath("$[?(@.name=='Machine Bench Press')]").isEmpty())
+           .andExpect(jsonPath("$[?(@.name=='Seated Row')].muscleGroup").value("Full Body Workout"))
+           .andExpect(jsonPath("$[?(@.name=='DB Deadlift')].muscleGroup").value("DB Bench Workout"))
+           .andExpect(jsonPath("$[?(@.name=='Smith Machine Squat')].muscleGroup").value("Leg Day"))
            .andExpect(jsonPath("$[?(@.name=='Prostowanie nóg na maszynie')]").isEmpty());
         mvc.perform(get("/api/images/leg-press-machine.jpg")).andExpect(status().isOk())
            .andExpect(content().contentTypeCompatibleWith("image/jpeg"));

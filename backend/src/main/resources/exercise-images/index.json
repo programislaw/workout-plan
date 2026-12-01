@@ -263,5 +263,65 @@
   "name": "Bench Row",
   "group": "Dumbbell Bench",
   "file": "bench-row.jpg"
+ },
+ {
+  "name": "Incline DB Bicep Curl",
+  "group": "DB Bench Workout",
+  "file": "incline-db-bicep-curl.jpg"
+ },
+ {
+  "name": "Decline DB Chest Press",
+  "group": "DB Bench Workout",
+  "file": "decline-db-chest-press.jpg"
+ },
+ {
+  "name": "Bulgarian Split Squat",
+  "group": "DB Bench Workout",
+  "file": "bulgarian-split-squat.jpg"
+ },
+ {
+  "name": "DB Hip Thrust",
+  "group": "DB Bench Workout",
+  "file": "db-hip-thrust.jpg"
+ },
+ {
+  "name": "DB Goblet Squat",
+  "group": "DB Bench Workout",
+  "file": "db-goblet-squat.jpg"
+ },
+ {
+  "name": "DB Russian Twist",
+  "group": "DB Bench Workout",
+  "file": "db-russian-twist.jpg"
+ },
+ {
+  "name": "DB Deadlift",
+  "group": "DB Bench Workout",
+  "file": "db-deadlift.jpg"
+ },
+ {
+  "name": "Treadmill Walk",
+  "group": "Full Body Workout",
+  "file": "treadmill-walk.jpg"
+ },
+ {
+  "name": "Seated Row",
+  "group": "Full Body Workout",
+  "file": "seated-row.jpg"
+ },
+ {
+  "name": "Chest Press Machine",
+  "group": "Full Body Workout",
+  "file": "chest-press-machine.jpg"
+ },
+ {
+  "name": "Leg Curl Machine",
+  "group": "Full Body Workout",
+  "file": "leg-curl-machine.jpg"
+ },
+ {
+  "name": "Kettlebell Deadlift",
+  "group": "Full Body Workout",
+  "file": "kettlebell-deadlift.jpg"
  }
 ]
